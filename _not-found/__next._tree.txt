@@ -1,4 +1,4 @@
-:HL["/bhumi-kasongan/_next/static/chunks/29mnukn7f8p5t.css","style"]
+:HL["/bhumi-kasongan/_next/static/chunks/27y5uyfsuhp5j.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"qt82upZStUvq0phHvSnDU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"jNOAiD1lXXCksp5JrEFm1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
