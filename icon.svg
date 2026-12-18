@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="8" fill="#180806"/>
-  <path d="M12.5 7.5H19.5L18.2 10.5C21.6 12.2 22.8 15.8 21.8 19.6C21 22.5 19.2 24.5 18.4 25.5H13.6C12.8 24.5 11 22.5 10.2 19.6C9.2 15.8 10.4 12.2 13.8 10.5L12.5 7.5Z" fill="#E06D44"/>
-  <path d="M11 6.5H21" stroke="#FFD29D" stroke-width="1.8" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="#a34829">
+  <title>Bhumi Kasongan</title>
+  <style>@media (prefers-color-scheme: dark) { svg { fill: #f39b75; } }</style>
+  <path fill-rule="evenodd" d="M23 236V122A105 105 0 0 1 233 122V236ZM86 99Q86 112 102 120C102 137 62 137 62 169Q62 192 91 207H165Q194 192 194 169C194 137 154 137 154 120Q170 112 170 99ZM110 61a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z"/>
 </svg>

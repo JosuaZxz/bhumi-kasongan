@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="#a34829">
+  <title>Bhumi Kasongan</title>
+  <style>@media (prefers-color-scheme: dark) { svg { fill: #f39b75; } }</style>
+  <path fill-rule="evenodd" d="M23 236V122A105 105 0 0 1 233 122V236ZM86 99Q86 112 102 120C102 137 62 137 62 169Q62 192 91 207H165Q194 192 194 169C194 137 154 137 154 120Q170 112 170 99ZM110 61a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z"/>
+</svg>
